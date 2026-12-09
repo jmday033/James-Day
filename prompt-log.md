@@ -515,3 +515,9 @@ Verification: the three existing test suites passed, including the version-sync 
 The author asked Claude (Anthropic) to add a USUHS modifier to the pension calculation. The engine already credited USU medical-school years in the retired-pay multiplier (not toward 20 years or pay longevity; 10 USC 2114(b), 2126 and 1405), but the input was a small number field defaulting to 0, so readers could miss it. It is now a yes/no question, "Did you go to medical school at USU?" (default No). Yes reveals a years field defaulting to 4, and a line under the headline numbers states the added annual pension, e.g. "Includes your 4 USU years: they add about $11,100/yr before tax to the pension at 20 (20% more than 20 years alone)." The copied summary lists USU years when entered. Version 3.11. No changes to the calculation engine.
 
 Verification: the three test suites passed. A headless Chromium run on the first example preset showed pension and benefits kept rising from $668k to $789k after selecting Yes, the note appearing with the expected text, and no page errors.
+
+## 2026-12-09 — CV update for Navy IM Assistant Specialty Leader application
+
+The author asked Claude (Anthropic) to update the academic CV for the Navy IM Assistant Specialty Leader call and to draft the 500-word personal statement. Claude edited only `career/academic-acp-cv-2026.md`: added FACP to the title, Navy Flight Surgeon to the summary line, the Marine Aircraft Group 24 Fleet Marine Force coordinator role (dates marked to confirm), and three scholarship items (Military Medicine commentary in preparation, Lean Six Sigma Green Belt project in progress, BUS 620 opportunity-cost project). The personal statement is not stored in this public repository. All additions come from the author's own statements; FACP date and FMF dates remain to be confirmed.
+
+Verification: read-back of the edited file; no code changed.
